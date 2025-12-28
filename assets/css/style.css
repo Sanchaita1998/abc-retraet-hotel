@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+}
+
+nav.navbar.navbar-expand-xl.mainnav {
+  background: #00575a;
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #ffffff;
+}
+a.bookingbtn.text-white {
+  text-decoration: none;
+}
+/* Reservation Enquiry Header Replica */
+.reservation-header {
+  text-align: center;
+  padding: 70px 20px 40px;
+  background: #ffffff;
+}
+
+.reservation-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  letter-spacing: 2px;
+  color: #2f2f2f;
+  margin-bottom: 15px;
+}
+
+/* Decorative divider */
+.divider {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0 20px;
+}
+
+.divider span {
+  width: 120px;
+  height: 1px;
+  background: #c49a6c;
+  position: relative;
+}
+
+.divider span::before,
+.divider span::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  width: 8px;
+  height: 8px;
+  border: 1px solid #c49a6c;
+  transform: rotate(45deg);
+}
+
+.divider span::before {
+  left: -15px;
+}
+
+.divider span::after {
+  right: -15px;
+}
+
+/* Paragraph */
+.reservation-subtext {
+  max-width: 820px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin: 40px 0;
+}
+
+/* Card */
+.booking-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.booking-card h5 {
+  font-family: 'Playfair Display', serif;
+  color: #0b5c63;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.form-control {
+  border: none;
+  border-bottom: 1px solid #d8cfc4;
+  border-radius: 0;
+  background: transparent;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #c49a6c;
+}
+
+/* FLEX SECTIONS */
+.date-row,
+.hotel-rooms,
+.personal-detail-part-one {
+  display: flex;
+  gap: 30px;
+}
+
+.date-row .form-control,
+.hotel-rooms .form-control,
+.personal-detail-part-one .form-control {
+  flex: 1;
+}
+
+/* Button */
+.btn-gold {
+  background: #c49a6c;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-gold:hover {
+  background: #b1875a;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .date-row,
+  .hotel-rooms,
+  .personal-detail-part-one {
+    flex-direction: column;
+  }
+}
+
+.footer {
+  background: #1f1f1f;
+  padding: 40px 0;
+  margin-top: 80px;
+  color: #fff;
+   font-family: 'Playfair Display', serif;
+}
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+}
+
+.login {
+    display: flex;
+    gap: 20px;
+}
